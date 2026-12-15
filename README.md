@@ -221,3 +221,4 @@ _Miscellaneous tools._
 - [Blockbench](https://github.com/JannisX11/blockbench) - Blockbench is a free, modern model editor for boxy models and pixel art textures.
 - [MultiMC](https://multimc.org/) - MultiMC is a custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once.
 - [pakkit](https://github.com/Heath123/pakkit) - A packet monitor for Minecraft written in Electron.
+- [will-it-break](https://master5724.github.io/will-it-break/) - Checks Paper/Spigot plugin jars against the real Paper API of each version (1.20.4 to 26.4) and tells you which ones will break before you update. Runs in the browser, nothing is uploaded; also a CLI.
